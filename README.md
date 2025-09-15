@@ -81,6 +81,6 @@ A SwiftUI app that helps users generate creative drawing prompts, save their art
 ## 📄 License & Contact  
 **License:** MIT  
 
-**Author:** Your Name  
+**Author:** Manu Nookala 
 - [LinkedIn](https://www.linkedin.com/in/yourprofile)  
 - your.email@example.com  
